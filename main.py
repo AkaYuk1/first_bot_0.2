@@ -7,9 +7,8 @@ from aiogram.filters import Command
 from aiogram.types import KeyboardButton, ReplyKeyboardMarkup
 
 # добовлем токен для иницилизации бота и добовляем диспечер
-TOKEN = os.getenv("TOKEN")
-if not TOKEN:
-    raise ValueError("не найдет TOKEN")
+TOKEN = "8141965431:AAFM0iQfVo5kVQB5n1o-gBOxTGCemS5DSak"
+
 
 bot = Bot(token=TOKEN)
 dp = Dispatcher()
